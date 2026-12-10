@@ -32,7 +32,9 @@ def render(user, stats):
         extra=(f' font-size="{size}"' if size else '')+(f' text-anchor="{anchor}"' if anchor else '')
         parts.append(f'<text x="{x}" y="{y}" fill="{color}"{extra}>{escape(str(s))}</text>')
     for i,line in enumerate(portrait):
-        txt(18,15+i*7.7,line,'#d7dce0',7.25)
+        # Explicit x offset: SVG renderers may collapse leading whitespace.
+        leading = len(line) - len(line.lstrip(' '))
+        txt(round(18 + leading * 4.365, 3), 15+i*7.7, line.lstrip(' ').replace(' ', '\u00a0'), '#d7dce0', 7.25)
     x=640; right=1410; y=42; line_h=28
     def heading(s):
         nonlocal y
