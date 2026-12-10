@@ -32,4 +32,18 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'chore: update public profile stats'
+          revision=$(git rev-parse HEAD)
+          python3 - "$revision" <<'PY'
+          import re, sys
+          from pathlib import Path
+          path = Path("README.md")
+          source = path.read_text()
+          pattern = r'(?<=src="https://raw.githubusercontent.com/antoniodfc/antoniodfc/)[0-9a-f]{40}(?=/assets/profile.svg")'
+          updated, count = re.subn(pattern, lambda _: sys.argv[1], source)
+          if count != 1:
+              raise SystemExit("Expected one versioned profile SVG reference")
+          path.write_text(updated)
+          PY
+          git add README.md
+          git commit -m 'chore: refresh profile image reference'
           git push
