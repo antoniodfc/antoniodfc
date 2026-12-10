@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="640" viewBox="0 0 1440 640" role="img" aria-labelledby="title desc">
+<title id="title">GitHub activity dashboard</title><desc id="desc">GitHub activity and public repository metrics for antoniodfc.</desc>
+<rect width="1440" height="640" rx="8" fill="#202428"/>
+<g font-family="DejaVu Sans Mono, Consolas, monospace" fill="#d7dce0" font-size="18">
+<text x="30" y="43" font-size="24" fill="#a8c9df">antoniodfc@github:~$ activity --dashboard</text>
+<text x="1410" y="43" text-anchor="end" fill="#8b949e" font-size="15">GITHUB TELEMETRY / 01</text>
+<path d="M30 60H1410" stroke="#424a52"/>
+<!-- BEGIN CARDS -->
+<rect x="30" y="82" width="330" height="105" rx="5" fill="#171b20"/><text x="48" y="108" fill="#d4a579" font-size="16" text-anchor="start">Contributions</text><text x="48" y="150" fill="#a8c9df" font-size="36" text-anchor="start">1,115</text><text x="48" y="173" fill="#8b949e" font-size="14" text-anchor="start">Rolling 12 months</text><rect x="380" y="82" width="330" height="105" rx="5" fill="#171b20"/><text x="398" y="108" fill="#d4a579" font-size="16" text-anchor="start">Repositories</text><text x="398" y="150" fill="#a8c9df" font-size="36" text-anchor="start">7</text><text x="398" y="173" fill="#8b949e" font-size="14" text-anchor="start">Public / owned</text><rect x="730" y="82" width="330" height="105" rx="5" fill="#171b20"/><text x="748" y="108" fill="#d4a579" font-size="16" text-anchor="start">Stars received</text><text x="748" y="150" fill="#a8c9df" font-size="36" text-anchor="start">4</text><text x="748" y="173" fill="#8b949e" font-size="14" text-anchor="start">Public / owned</text><rect x="1080" y="82" width="330" height="105" rx="5" fill="#171b20"/><text x="1098" y="108" fill="#d4a579" font-size="16" text-anchor="start">Followers</text><text x="1098" y="150" fill="#a8c9df" font-size="36" text-anchor="start">22</text><text x="1098" y="173" fill="#8b949e" font-size="14" text-anchor="start">GitHub audience</text>
+<!-- END CARDS -->
+<path d="M710 211V345 M30 355H1410" stroke="#424a52"/><!-- BEGIN MIX -->
+<text x="30" y="229" fill="#d4a579" font-size="18" text-anchor="start">01 / ACTIVITY MIX</text><rect x="30" y="252" width="650" height="19" rx="5" fill="#313840"/><rect x="30" y="252" width="539.5" height="19" rx="5" fill="#3fb950"/><rect x="569.5" y="252" width="110.5" height="19" rx="5" fill="#58a6ff"/><text x="30" y="304" fill="#3fb950" font-size="18" text-anchor="start">83% Commits</text><text x="350" y="304" fill="#58a6ff" font-size="18" text-anchor="start">17% Pull requests</text><text x="30" y="337" fill="#8b949e" font-size="14" text-anchor="start">GitHub profile breakdown · supplied capture</text>
+<!-- END MIX -->
+<!-- BEGIN LANGS -->
+<text x="744" y="229" fill="#d4a579" font-size="18" text-anchor="start">02 / TOP LANGUAGES</text><text x="744" y="269" fill="#8b949e" font-size="16" text-anchor="start">Public owned repositories · by code bytes</text><text x="744" y="303" fill="#a8c9df" font-size="17" text-anchor="start">Awaiting API refresh</text>
+<!-- END LANGS -->
+<!-- BEGIN CAL -->
+<text x="30" y="384" fill="#d4a579" font-size="18" text-anchor="start">03 / CONTRIBUTION CALENDAR</text><text x="30" y="418" fill="#8b949e" font-size="16" text-anchor="start">Rolling 12 months · daily activity</text><text x="30" y="475" fill="#a8c9df" font-size="17" text-anchor="start">Daily activity will appear after the first API refresh.</text>
+<!-- END CAL -->
+<path d="M30 585H1410" stroke="#424a52"/><!-- BEGIN FOOT -->
+<text x="30" y="616" fill="#8b949e" font-size="14" text-anchor="start">Initial snapshot: supplied GitHub profile + verified public repository metrics.</text>
+<!-- END FOOT -->
+</g></svg>
