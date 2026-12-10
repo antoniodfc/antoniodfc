@@ -1,0 +1,93 @@
+{
+  "username": "antoniodfc",
+  "sections": [
+    {
+      "title": "Profile",
+      "rows": [
+        [
+          "Name",
+          "Antonio Da Fonseca Correia"
+        ],
+        [
+          "Role",
+          "DevOps / AI Platform Engineer"
+        ],
+        [
+          "Experience",
+          "~6 years in production"
+        ],
+        [
+          "Location",
+          "Paris, France"
+        ],
+        [
+          "Focus",
+          "Cloud, MLOps, FinOps, Automation"
+        ]
+      ]
+    },
+    {
+      "title": "Tech Stack",
+      "rows": [
+        [
+          "Cloud",
+          "AWS, GCP, Scaleway"
+        ],
+        [
+          "IaC",
+          "Terraform, Ansible"
+        ],
+        [
+          "Containers",
+          "Docker, Kubernetes"
+        ],
+        [
+          "Languages",
+          "Python, Bash, HCL"
+        ],
+        [
+          "CI/CD",
+          "GitHub Actions, GitLab CI, Jenkins"
+        ],
+        [
+          "Observability",
+          "Prometheus, Grafana, OpenObserve"
+        ],
+        [
+          "AI",
+          "LLMs, Vector Databases, ML Pipelines"
+        ]
+      ]
+    },
+    {
+      "title": "Projects",
+      "rows": [
+        [
+          "Open source",
+          "Wasteless"
+        ],
+        [
+          "AI automation",
+          "Inbox Pilot, Switchboard"
+        ]
+      ]
+    },
+    {
+      "title": "Contact",
+      "rows": [
+        [
+          "Website",
+          "antoniodafonseca.com"
+        ],
+        [
+          "LinkedIn",
+          "antonio-da-fonseca-pro"
+        ],
+        [
+          "Languages",
+          "Portuguese, French, English"
+        ]
+      ]
+    }
+  ]
+}
