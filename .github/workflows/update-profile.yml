@@ -1,6 +1,13 @@
 name: Update terminal profile
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/render.py'
+      - 'assets/portrait.txt'
+      - 'profile.json'
+      - '.github/workflows/update-profile.yml'
   schedule:
     - cron: '17 6 * * *'
 permissions:
