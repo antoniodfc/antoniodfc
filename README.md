@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/antoniodfc/antoniodfc/4e44d265fabb4e30267dc935f249ced23fc6131f/assets/profile.svg" alt="Antonio Da Fonseca Correia | DevOps, AI Platform Engineering, Cloud and FinOps" width="100%" />
+  <img src="https://raw.githubusercontent.com/antoniodfc/antoniodfc/e1102cafb0b8482077e7218054bbfef421420abf/assets/profile.svg" alt="Antonio Da Fonseca Correia | DevOps, AI Platform Engineering, Cloud and FinOps" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/antoniodfc/antoniodfc/4e44d265fabb4e30267dc935f249ced23fc6131f/assets/dashboard.svg" alt="GitHub activity dashboard: contributions, public repositories, stars, followers, language breakdown and contribution calendar" width="100%" />
+  <img src="https://raw.githubusercontent.com/antoniodfc/antoniodfc/e1102cafb0b8482077e7218054bbfef421420abf/assets/dashboard.svg" alt="GitHub activity dashboard: contributions, public repositories, stars, followers, language breakdown and contribution calendar" width="100%" />
 </p>
 
 <p align="center">
